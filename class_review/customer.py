@@ -12,11 +12,10 @@ class Customer:
             price = 0
         elif self.age < 20:
             price = 1000
+        elif self.age >= 75:
+            price = 500
         elif self.age >= 65:
-            if self.age >= 75:
-                price = 500
-            else:
-                price = 1200
+            price = 1200
         else:
             price = 1500
 
@@ -75,7 +74,7 @@ print(michelle.entry_fee())  # 0 という値を出力
 print(PARTITION)
 
 # C-6. 75歳以上の料金区分の追加
-tester = Customer(age=75)
+tester = Customer(age=66)
 print(tester.entry_fee())
 print(PARTITION)
 
